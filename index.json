@@ -135,6 +135,67 @@
     },
     {
       "apiVersion": "^3.2",
+      "archiveSizeBytes": 57722,
+      "description": "Encode captured text and binary data, and decode Base64 or MIME-preserving data URLs locally.",
+      "displayName": "Base64",
+      "packageId": "infiniti.base64",
+      "permissionFingerprint": "39f56b88ed748994454d4c5ab068674a9b9722a10c59c73379fc2bfed9dbce13",
+      "permissionReport": {
+        "backgroundClipCreated": false,
+        "credentials": [],
+        "externalNavigation": [],
+        "externalWrites": [],
+        "http": [],
+        "packageState": false,
+        "providers": [],
+        "selectedInput": true,
+        "sourceApplication": false
+      },
+      "portableSettings": [],
+      "releaseUrl": "https://github.com/azure06/clipsx-extensions/releases/download/base64-v2.0.1/base64-2.0.1.clipsx",
+      "sha256": "b058f74cba8a71c68da94d382452106f46ffc9a94e656fa67ae62c556838f208",
+      "version": "2.0.1",
+      "contributions": [
+        "detect-base64",
+        "base64-summary",
+        "base64-codec"
+      ],
+      "httpOrigins": [],
+      "externalNavigationOrigins": [],
+      "credentialLabels": [],
+      "providers": [],
+      "publisher": {
+        "id": "infiniti",
+        "displayName": "Infiniti",
+        "verified": true
+      },
+      "categories": [
+        "Developer Tools"
+      ],
+      "tags": [
+        "base64",
+        "encoding",
+        "binary"
+      ],
+      "publishedAt": "2026-12-09T07:32:41Z",
+      "updatedAt": "2026-12-09T07:32:41Z",
+      "license": "MIT",
+      "homepageUrl": "https://github.com/azure06/clipsx-extensions/tree/main/extensions/base64",
+      "repositoryUrl": "https://github.com/azure06/clipsx-extensions",
+      "documentationUrl": "https://github.com/azure06/clipsx-extensions/blob/main/extensions/base64/README.md",
+      "iconAssets": {
+        "light": {
+          "url": "https://raw.githubusercontent.com/azure06/clipsx-registry/main/icons/base64-2.0.1-light.png",
+          "sha256": "c0aafdf7442a3a881f3a50143c85485dc40aba63e1272f77fe9c754d10dd88ca"
+        },
+        "dark": {
+          "url": "https://raw.githubusercontent.com/azure06/clipsx-registry/main/icons/base64-2.0.1-dark.png",
+          "sha256": "4cdb9e453d56a7a4315a5ea61b2a02ed7f81103117cc6fc4e96233c019b9e548"
+        }
+      }
+    },
+    {
+      "apiVersion": "^3.2",
       "archiveSizeBytes": 293307,
       "description": "Convert tables, structured data, TypeScript shapes, and URLs locally.",
       "displayName": "Data Tools",
@@ -471,6 +532,71 @@
         "dark": {
           "url": "https://raw.githubusercontent.com/azure06/clipsx-registry/main/icons/rewrite-2.0.0-dark.png",
           "sha256": "dc0a00e2f13400af3ab7c5ff40a354dfc68ee412e16733a78f0783a45df32160"
+        }
+      }
+    },
+    {
+      "apiVersion": "^3.2",
+      "archiveSizeBytes": 48627,
+      "description": "Rewrite copied text with the configured local generation model.",
+      "displayName": "Rewrite",
+      "packageId": "infiniti.rewrite",
+      "permissionFingerprint": "f592a6c57f60b6d078197ea9c4000ce548bc92f69b7e572fdf75a929dc1a123e",
+      "permissionReport": {
+        "backgroundClipCreated": true,
+        "credentials": [],
+        "externalNavigation": [],
+        "externalWrites": [],
+        "http": [],
+        "packageState": false,
+        "providers": [
+          "generation.text"
+        ],
+        "selectedInput": true,
+        "sourceApplication": true
+      },
+      "portableSettings": [],
+      "releaseUrl": "https://github.com/azure06/clipsx-extensions/releases/download/rewrite-v2.0.4/rewrite-2.0.4.clipsx",
+      "sha256": "f92e5a4d01adca27b144b3a88f5e56da53572f54e54d3d3f1284551bf4912406",
+      "version": "2.0.4",
+      "contributions": [
+        "rewrite"
+      ],
+      "httpOrigins": [],
+      "externalNavigationOrigins": [],
+      "credentialLabels": [],
+      "providers": [
+        "generation.text"
+      ],
+      "publisher": {
+        "id": "infiniti",
+        "displayName": "Infiniti",
+        "verified": true
+      },
+      "categories": [
+        "AI",
+        "Productivity"
+      ],
+      "tags": [
+        "rewrite",
+        "writing",
+        "translation",
+        "automation"
+      ],
+      "publishedAt": "2026-12-09T07:32:52Z",
+      "updatedAt": "2026-12-09T07:32:52Z",
+      "license": "Apache-2.0",
+      "homepageUrl": "https://github.com/azure06/clipsx-extensions/tree/main/extensions/rewrite",
+      "repositoryUrl": "https://github.com/azure06/clipsx-extensions",
+      "documentationUrl": "https://github.com/azure06/clipsx-extensions/blob/main/extensions/rewrite/README.md",
+      "iconAssets": {
+        "light": {
+          "url": "https://raw.githubusercontent.com/azure06/clipsx-registry/main/icons/rewrite-2.0.4-light.png",
+          "sha256": "80f148eb9348882b43caa426bd552b44703b84e7e3d2b4c3f7cfbdc03f99b7a4"
+        },
+        "dark": {
+          "url": "https://raw.githubusercontent.com/azure06/clipsx-registry/main/icons/rewrite-2.0.4-dark.png",
+          "sha256": "6479c795ce4aca5a9e097ea992e864023c95d812ade797cfec4b5d85832cf871"
         }
       }
     }
