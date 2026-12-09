@@ -1,0 +1,65 @@
+{
+  "apiVersion": "^3.2",
+  "archiveSizeBytes": 48627,
+  "description": "Rewrite copied text with the configured local generation model.",
+  "displayName": "Rewrite",
+  "packageId": "infiniti.rewrite",
+  "permissionFingerprint": "f592a6c57f60b6d078197ea9c4000ce548bc92f69b7e572fdf75a929dc1a123e",
+  "permissionReport": {
+    "backgroundClipCreated": true,
+    "credentials": [],
+    "externalNavigation": [],
+    "externalWrites": [],
+    "http": [],
+    "packageState": false,
+    "providers": [
+      "generation.text"
+    ],
+    "selectedInput": true,
+    "sourceApplication": true
+  },
+  "portableSettings": [],
+  "releaseUrl": "https://github.com/azure06/clipsx-extensions/releases/download/rewrite-v2.0.4/rewrite-2.0.4.clipsx",
+  "sha256": "f92e5a4d01adca27b144b3a88f5e56da53572f54e54d3d3f1284551bf4912406",
+  "version": "2.0.4",
+  "contributions": [
+    "rewrite"
+  ],
+  "httpOrigins": [],
+  "externalNavigationOrigins": [],
+  "credentialLabels": [],
+  "providers": [
+    "generation.text"
+  ],
+  "publisher": {
+    "id": "infiniti",
+    "displayName": "Infiniti",
+    "verified": true
+  },
+  "categories": [
+    "AI",
+    "Productivity"
+  ],
+  "tags": [
+    "rewrite",
+    "writing",
+    "translation",
+    "automation"
+  ],
+  "publishedAt": "2026-12-09T07:32:52Z",
+  "updatedAt": "2026-12-09T07:32:52Z",
+  "license": "Apache-2.0",
+  "homepageUrl": "https://github.com/azure06/clipsx-extensions/tree/main/extensions/rewrite",
+  "repositoryUrl": "https://github.com/azure06/clipsx-extensions",
+  "documentationUrl": "https://github.com/azure06/clipsx-extensions/blob/main/extensions/rewrite/README.md",
+  "iconAssets": {
+    "light": {
+      "url": "https://raw.githubusercontent.com/azure06/clipsx-registry/main/icons/rewrite-2.0.4-light.png",
+      "sha256": "80f148eb9348882b43caa426bd552b44703b84e7e3d2b4c3f7cfbdc03f99b7a4"
+    },
+    "dark": {
+      "url": "https://raw.githubusercontent.com/azure06/clipsx-registry/main/icons/rewrite-2.0.4-dark.png",
+      "sha256": "6479c795ce4aca5a9e097ea992e864023c95d812ade797cfec4b5d85832cf871"
+    }
+  }
+}
