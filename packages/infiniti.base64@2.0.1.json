@@ -1,0 +1,61 @@
+{
+  "apiVersion": "^3.2",
+  "archiveSizeBytes": 57722,
+  "description": "Encode captured text and binary data, and decode Base64 or MIME-preserving data URLs locally.",
+  "displayName": "Base64",
+  "packageId": "infiniti.base64",
+  "permissionFingerprint": "39f56b88ed748994454d4c5ab068674a9b9722a10c59c73379fc2bfed9dbce13",
+  "permissionReport": {
+    "backgroundClipCreated": false,
+    "credentials": [],
+    "externalNavigation": [],
+    "externalWrites": [],
+    "http": [],
+    "packageState": false,
+    "providers": [],
+    "selectedInput": true,
+    "sourceApplication": false
+  },
+  "portableSettings": [],
+  "releaseUrl": "https://github.com/azure06/clipsx-extensions/releases/download/base64-v2.0.1/base64-2.0.1.clipsx",
+  "sha256": "b058f74cba8a71c68da94d382452106f46ffc9a94e656fa67ae62c556838f208",
+  "version": "2.0.1",
+  "contributions": [
+    "detect-base64",
+    "base64-summary",
+    "base64-codec"
+  ],
+  "httpOrigins": [],
+  "externalNavigationOrigins": [],
+  "credentialLabels": [],
+  "providers": [],
+  "publisher": {
+    "id": "infiniti",
+    "displayName": "Infiniti",
+    "verified": true
+  },
+  "categories": [
+    "Developer Tools"
+  ],
+  "tags": [
+    "base64",
+    "encoding",
+    "binary"
+  ],
+  "publishedAt": "2026-12-09T07:32:41Z",
+  "updatedAt": "2026-12-09T07:32:41Z",
+  "license": "MIT",
+  "homepageUrl": "https://github.com/azure06/clipsx-extensions/tree/main/extensions/base64",
+  "repositoryUrl": "https://github.com/azure06/clipsx-extensions",
+  "documentationUrl": "https://github.com/azure06/clipsx-extensions/blob/main/extensions/base64/README.md",
+  "iconAssets": {
+    "light": {
+      "url": "https://raw.githubusercontent.com/azure06/clipsx-registry/main/icons/base64-2.0.1-light.png",
+      "sha256": "c0aafdf7442a3a881f3a50143c85485dc40aba63e1272f77fe9c754d10dd88ca"
+    },
+    "dark": {
+      "url": "https://raw.githubusercontent.com/azure06/clipsx-registry/main/icons/base64-2.0.1-dark.png",
+      "sha256": "4cdb9e453d56a7a4315a5ea61b2a02ed7f81103117cc6fc4e96233c019b9e548"
+    }
+  }
+}
