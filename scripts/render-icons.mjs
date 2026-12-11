@@ -12,7 +12,6 @@ const icons = {
   base64: ['base64/icons/binary-mark-light.svg', 'base64/icons/binary-mark-dark.svg'],
   'data-tools': ['data-tools/icons/package-light.svg', 'data-tools/icons/package-dark.svg'],
   'jwt-inspector': ['jwt-inspector/icons/jwt-mark-light.svg', 'jwt-inspector/icons/jwt-mark-dark.svg'],
-  mermaid: ['mermaid-viewer/icons/mermaid.svg', 'mermaid-viewer/icons/mermaid.svg'],
   rewrite: ['rewrite/icons/rewrite-light.svg', 'rewrite/icons/rewrite-dark.svg'],
 }
 
